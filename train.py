@@ -125,7 +125,7 @@ def train(args):
     scheduler = optim.lr_scheduler.LambdaLR(optimizer, lr_lambda)
     scaler = GradScaler()  # Mixed Precision
     ###################@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-    start_epoch = 1
+    start_epoch = 10
     #################@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
     global_step = 0
 
